@@ -147,7 +147,7 @@ https://www.youtube.com/watch?v=wUDbMJtR1sM
 
 ### Dual Boot Setup with Secure Boot Enabled
 
-https://www.youtube.com/watch?v=JxPsKhJGTrs
+https://www.youtube.com/KAt49B6rSFI
 
 <hr>
 

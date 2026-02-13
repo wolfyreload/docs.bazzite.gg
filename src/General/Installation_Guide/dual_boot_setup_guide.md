@@ -44,7 +44,7 @@ If you install Windows after Bazzite, you can restore Bazzite's bootloader with 
 
 !!! warning "Bazzite only supports the BTRFS filesystem for `/`."
 
-If you need a tutorial video for manual partitioning, watch this [tutorial at timestamp 9:10](https://www.youtube.com/watch?v=JxPsKhJGTrs&t=550s).
+If you need a tutorial video for manual partitioning, watch this [tutorial at timestamp 9:10](https://www.youtube.com/watch?v=KAt49B6rSFI&t=493s).
 
 1.  Select Installation Destination
 2.  Select `Advanced Custom(Blivet-GUI)` under Storage Configuration.
